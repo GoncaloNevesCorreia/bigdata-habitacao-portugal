@@ -1,0 +1,309 @@
+dico,concelho,nuts3,populacao_censos2021,agregados_censos2021,alojamentos_censos2021,densidade_hab_km2,preco_mediano_m2,alojamento_local_pct,necessidade_total,carenciados,classe_media,periodo,renda_m2_eur,estado_dado
+1106,Lisboa,Grande Lisboa,545796,242571,319640,5458.0,4875.0,3.71,32760.6,19102.8,13657.8,1.º Trimestre de 2025,13.16,Dado provisório
+1111,Sintra,Grande Lisboa,385606,153222,184095,1209.0,2733.0,0.67,32417.0,20100.2,12316.9,1.º Trimestre de 2025,13.16,Dado provisório
+1317,Vila Nova de Gaia,Área Metropolitana do Porto,303824,121298,144146,1808.0,2474.0,1.15,9488.5,5394.8,4093.7,1.º Trimestre de 2025,9.12,Dado provisório
+1312,Porto,Área Metropolitana do Porto,231800,102214,133352,5654.0,3347.0,7.33,17441.0,10843.3,6597.7,1.º Trimestre de 2025,9.12,Dado provisório
+1105,Cascais,Grande Lisboa,214124,86484,110551,2207.0,4550.0,2.5,8625.2,5091.4,3533.8,1.º Trimestre de 2025,13.16,Dado provisório
+1107,Loures,Grande Lisboa,201590,81702,97848,1207.0,3057.0,0.25,17867.0,11425.5,6441.5,1.º Trimestre de 2025,13.16,Dado provisório
+1503,Almada,Península de Setúbal,177238,75692,101521,2532.0,3160.0,1.76,13408.1,8349.2,5058.8,1.º Trimestre de 2025,10.24,Dado provisório
+1115,Amadora,Grande Lisboa,171454,73539,87144,7144.0,2986.0,0.24,17937.7,11970.1,5967.6,1.º Trimestre de 2025,13.16,Dado provisório
+1110,Oeiras,Grande Lisboa,171658,73026,86751,3732.0,4187.0,0.71,6224.4,3168.0,3056.3,1.º Trimestre de 2025,13.16,Dado provisório
+1308,Matosinhos,Área Metropolitana do Porto,172557,69997,82246,2783.0,3004.0,0.78,4775.4,2775.6,1999.8,1.º Trimestre de 2025,9.12,Dado provisório
+1116,Odivelas,Grande Lisboa,148034,60139,71883,5483.0,3282.0,0.15,14360.4,9435.3,4925.1,1.º Trimestre de 2025,13.16,Dado provisório
+1510,Seixal,Península de Setúbal,166507,67669,82909,1753.0,2654.0,0.46,15673.9,9435.9,6237.9,1.º Trimestre de 2025,10.24,Dado provisório
+3103,Funchal,Região Autónoma da Madeira,105782,40968,52234,1392.0,3100.0,,4016.4,2313.8,1702.6,1.º Trimestre de 2025,10.44,Dado provisório
+1114,Vila Franca de Xira,Grande Lisboa,137529,55696,65237,432.0,2605.0,0.1,7993.4,4368.8,3624.6,1.º Trimestre de 2025,13.16,Dado provisório
+1304,Gondomar,Área Metropolitana do Porto,164257,64064,74537,1244.0,2138.0,0.23,5353.8,2667.1,2686.8,1.º Trimestre de 2025,9.12,Dado provisório
+1512,Setúbal,Península de Setúbal,123496,51229,63195,537.0,2468.0,1.72,8807.7,5152.7,3655.0,1.º Trimestre de 2025,10.24,Dado provisório
+0303,Braga,Cávado,193324,72012,88623,1056.0,1996.0,0.81,9364.0,4330.2,5033.8,1.º Trimestre de 2025,6.95,Dado provisório
+1306,Maia,Área Metropolitana do Porto,134977,52132,59615,1626.0,2370.0,0.09,3163.5,1504.1,1659.4,1.º Trimestre de 2025,9.12,Dado provisório
+0808,Loulé,Algarve,72332,29512,67096,95.0,3993.0,10.71,7562.8,5275.4,2287.5,1.º Trimestre de 2025,9.92,Dado provisório
+1504,Barreiro,Península de Setúbal,78345,34366,41779,2176.0,2508.0,0.25,7540.5,4735.6,2804.9,1.º Trimestre de 2025,10.24,Dado provisório
+0811,Portimão,Algarve,59845,25228,49296,329.0,2953.0,12.07,7966.6,5516.4,2450.2,1.º Trimestre de 2025,9.92,Dado provisório
+1109,Mafra,Grande Lisboa,86515,33209,44882,296.0,2860.0,2.56,3780.5,2075.3,1705.2,1.º Trimestre de 2025,13.16,Dado provisório
+1315,Valongo,Área Metropolitana do Porto,94672,36623,41762,1262.0,2079.0,0.08,3137.1,1442.7,1694.4,1.º Trimestre de 2025,9.12,Dado provisório
+1506,Moita,Península de Setúbal,66255,27506,34588,1205.0,2226.0,0.18,7216.3,4444.2,2772.1,1.º Trimestre de 2025,10.24,Dado provisório
+1113,Torres Vedras,Oeste,83072,32683,46324,204.0,2150.0,0.85,6019.1,2990.8,3028.3,1.º Trimestre de 2025,7.14,Dado provisório
+1507,Montijo,Península de Setúbal,55682,22155,27887,160.0,2472.0,0.38,5114.4,2907.1,2207.3,1.º Trimestre de 2025,10.24,Dado provisório
+0603,Coimbra,Região de Coimbra,140816,59987,81872,441.0,2095.0,0.67,7495.4,3396.6,4098.8,1.º Trimestre de 2025,6.81,Dado provisório
+0308,Guimarães,Ave,156830,57737,69853,651.0,1607.0,0.47,5538.8,1972.4,3566.4,1.º Trimestre de 2025,5.43,Dado provisório
+0801,Albufeira,Algarve,44164,17908,45083,313.0,3285.0,23.0,6323.2,4529.8,1793.3,1.º Trimestre de 2025,9.92,Dado provisório
+0109,Santa Maria da Feira,Área Metropolitana do Porto,136674,50966,62470,633.0,1636.0,0.17,4027.1,1430.4,2596.6,1.º Trimestre de 2025,9.12,Dado provisório
+0805,Faro,Algarve,67622,28367,38638,333.0,2985.0,3.31,4264.0,2363.4,1900.6,1.º Trimestre de 2025,9.92,Dado provisório
+1316,Vila do Conde,Área Metropolitana do Porto,80825,29223,38675,542.0,2163.0,1.11,2663.8,1251.3,1412.6,1.º Trimestre de 2025,9.12,Dado provisório
+0105,Aveiro,Região de Aveiro,80954,32969,42182,409.0,2343.0,1.71,4130.4,2038.9,2091.4,1.º Trimestre de 2025,6.43,Dado provisório
+1313,Póvoa de Varzim,Área Metropolitana do Porto,64255,23473,36143,784.0,2271.0,0.89,4629.9,2393.7,2236.2,1.º Trimestre de 2025,9.12,Dado provisório
+1009,Leiria,Região de Leiria,128603,51438,70307,228.0,1814.0,0.35,7489.8,3059.7,4430.1,1.º Trimestre de 2025,5.92,Dado provisório
+1609,Viana do Castelo,Alto Minho,85778,33072,49171,269.0,1810.0,1.07,4900.9,2047.3,2853.6,1.º Trimestre de 2025,5.91,Dado provisório
+1508,Palmela,Península de Setúbal,68852,26778,34651,148.0,2263.0,0.72,5054.9,2571.5,2483.4,1.º Trimestre de 2025,10.24,Dado provisório
+0312,Vila Nova de Famalicão,Ave,133534,48213,57678,661.0,1747.0,0.21,5684.6,1927.2,3757.4,1.º Trimestre de 2025,5.43,Dado provisório
+0302,Barcelos,Cávado,116752,40209,49821,308.0,1571.0,0.32,4494.3,1617.1,2877.1,1.º Trimestre de 2025,6.95,Dado provisório
+1310,Paredes,Área Metropolitana do Porto,84354,30148,36087,537.0,1568.0,0.14,3690.1,1283.4,2406.7,1.º Trimestre de 2025,9.12,Dado provisório
+3108,Santa Cruz,Região Autónoma da Madeira,42168,15641,20373,521.0,2500.0,,1398.5,794.2,604.3,1.º Trimestre de 2025,10.44,Dado provisório
+0807,Lagos,Algarve,33494,14115,27933,157.0,3801.0,16.78,2930.6,2131.3,799.2,1.º Trimestre de 2025,9.92,Dado provisório
+1511,Sesimbra,Península de Setúbal,52384,20564,33163,267.0,2765.0,2.85,2349.8,1200.4,1149.4,1.º Trimestre de 2025,10.24,Dado provisório
+0810,Olhão,Algarve,44614,18013,26888,341.0,2614.0,6.11,1910.9,1057.8,853.1,1.º Trimestre de 2025,9.92,Dado provisório
+0813,Silves,Algarve,37766,15736,33498,56.0,2746.0,8.03,3591.7,2212.2,1379.5,1.º Trimestre de 2025,9.92,Dado provisório
+1006,Caldas da Rainha,Oeste,50910,21313,31590,199.0,1962.0,2.16,3789.9,1870.4,1919.5,1.º Trimestre de 2025,7.14,Dado provisório
+0814,Tavira,Algarve,27523,11606,25608,45.0,3103.0,11.64,1684.8,1187.0,497.7,1.º Trimestre de 2025,9.92,Dado provisório
+0605,Figueira da Foz,Região de Coimbra,58951,24606,44072,156.0,1718.0,1.17,3782.8,1625.8,2157.0,1.º Trimestre de 2025,6.81,Dado provisório
+4203,Ponta Delgada,Região Autónoma dos Açores,67229,23930,29150,289.0,1912.0,,1872.3,699.5,1172.8,1.º Trimestre de 2025,5.4,Dado provisório
+3102,Câmara de Lobos,Região Autónoma da Madeira,32162,10712,13746,619.0,2484.0,,1121.7,576.8,544.9,1.º Trimestre de 2025,10.44,Dado provisório
+1823,Viseu,Viseu Dão Lafões,99551,39107,56641,196.0,1553.0,0.25,5844.8,2152.1,3692.7,1.º Trimestre de 2025,5.43,Dado provisório
+1311,Penafiel,Tâmega e Sousa,69629,25182,31864,328.0,1422.0,0.35,2223.5,733.6,1490.0,1.º Trimestre de 2025,3.94,Dado provisório
+0211,Odemira,Alentejo Litoral,29538,11399,22129,17.0,1708.0,3.91,2933.9,1521.2,1412.8,1.º Trimestre de 2025,8.06,Dado provisório
+0115,Ovar,Região de Aveiro,54953,20919,28587,371.0,1713.0,1.17,2315.6,888.0,1427.6,1.º Trimestre de 2025,6.43,Dado provisório
+0705,Évora,Alentejo Central,53577,22359,29755,41.0,2140.0,1.43,2147.7,924.9,1222.8,1.º Trimestre de 2025,4.87,Dado provisório
+1416,Santarém,Lezíria do Tejo,58662,24342,34797,106.0,1391.0,0.44,5867.3,2602.6,3264.7,1.º Trimestre de 2025,6.06,Dado provisório
+1101,Alenquer,Oeste,44442,17275,23583,146.0,1798.0,0.53,2924.5,1406.0,1518.5,1.º Trimestre de 2025,7.14,Dado provisório
+0306,Esposende,Cávado,35132,12418,22045,370.0,2118.0,2.79,1991.4,855.2,1136.2,1.º Trimestre de 2025,6.95,Dado provisório
+0110,Ílhavo,Região de Aveiro,39235,15621,22515,537.0,2188.0,1.36,2149.5,979.0,1170.4,1.º Trimestre de 2025,6.43,Dado provisório
+0806,Lagoa,Algarve,23725,9675,21104,270.0,3107.0,15.18,1744.0,1075.9,668.0,1.º Trimestre de 2025,9.92,Dado provisório
+0107,Espinho,Área Metropolitana do Porto,31043,12498,16023,1478.0,2703.0,1.04,588.6,314.6,274.0,1.º Trimestre de 2025,9.12,Dado provisório
+1001,Alcobaça,Oeste,54965,22421,35445,135.0,1750.0,2.84,3522.0,1385.0,2137.1,1.º Trimestre de 2025,7.14,Dado provisório
+1318,Trofa,Área Metropolitana do Porto,38548,13951,15992,535.0,1792.0,0.14,1996.4,778.9,1217.5,1.º Trimestre de 2025,9.12,Dado provisório
+0816,Vila Real de Santo António,Algarve,18824,7656,20740,309.0,2914.0,6.05,927.7,574.2,353.4,1.º Trimestre de 2025,9.92,Dado provisório
+1309,Paços de Ferreira,Tâmega e Sousa,55595,19098,22368,783.0,1461.0,0.14,1629.4,467.9,1161.5,1.º Trimestre de 2025,3.94,Dado provisório
+1421,Ourém,Médio Tejo,44538,17301,29808,107.0,1283.0,0.98,3105.0,1144.0,1961.0,1.º Trimestre de 2025,6.0,Dado provisório
+0313,Vila Verde,Cávado,46444,16254,24455,203.0,1456.0,0.29,2312.5,838.7,1473.7,1.º Trimestre de 2025,6.95,Dado provisório
+1607,Ponte de Lima,Alto Minho,41164,14947,22850,129.0,1282.0,1.81,1670.3,597.8,1072.6,1.º Trimestre de 2025,5.91,Dado provisório
+3107,Ribeira Brava,Região Autónoma da Madeira,12680,4716,6971,195.0,1589.0,,662.0,,,1.º Trimestre de 2025,10.44,Dado provisório
+0101,Águeda,Região de Aveiro,46119,17892,23114,138.0,1250.0,0.22,2544.5,780.1,1764.4,1.º Trimestre de 2025,6.43,Dado provisório
+1014,Peniche,Oeste,26429,11008,21524,339.0,2082.0,6.15,1520.7,759.9,760.8,1.º Trimestre de 2025,7.14,Dado provisório
+1307,Marco de Canaveses,Tâmega e Sousa,49541,18011,25058,245.0,1271.0,1.01,1902.8,579.1,1323.7,1.º Trimestre de 2025,3.94,Dado provisório
+1509,Santiago do Cacém,Alentejo Litoral,27772,12203,18522,26.0,1935.0,1.81,1671.0,838.4,832.5,1.º Trimestre de 2025,8.06,Dado provisório
+1301,Amarante,Tâmega e Sousa,52116,19646,29418,173.0,1176.0,0.75,1568.7,437.6,1131.1,1.º Trimestre de 2025,3.94,Dado provisório
+1513,Sines,Alentejo Litoral,14198,5919,8653,70.0,2340.0,1.75,1313.9,801.0,512.9,1.º Trimestre de 2025,8.06,Dado provisório
+1502,Alcochete,Península de Setúbal,19143,7437,9178,150.0,2765.0,0.64,286.2,156.8,129.4,1.º Trimestre de 2025,10.24,Dado provisório
+1405,Benavente,Lezíria do Tejo,29709,11697,15078,57.0,1941.0,0.19,2246.6,1008.1,1238.5,1.º Trimestre de 2025,6.06,Dado provisório
+1418,Tomar,Médio Tejo,36413,15692,26061,104.0,1217.0,1.03,1733.4,710.2,1023.2,1.º Trimestre de 2025,6.0,Dado provisório
+0205,Beja,Baixo Alentejo,33394,13597,20166,29.0,1195.0,0.49,2807.9,1145.6,1662.3,1.º Trimestre de 2025,5.5,Dado provisório
+1011,Nazaré,Oeste,14881,6217,13726,181.0,2332.0,9.28,698.8,385.2,313.5,1.º Trimestre de 2025,7.14,Dado provisório
+0113,Oliveira de Azeméis,Área Metropolitana do Porto,66175,24939,30645,411.0,1333.0,0.1,2582.4,698.8,1883.6,1.º Trimestre de 2025,9.12,Dado provisório
+1314,Santo Tirso,Área Metropolitana do Porto,67709,25396,30918,494.0,1651.0,0.13,1999.5,518.9,1480.6,1.º Trimestre de 2025,9.12,Dado provisório
+1505,Grândola,Alentejo Litoral,13822,5646,12531,17.0,2426.0,6.04,608.5,376.7,231.8,1.º Trimestre de 2025,8.06,Dado provisório
+1305,Lousada,Tâmega e Sousa,47364,16705,20038,493.0,1294.0,0.16,2053.6,512.7,1540.9,1.º Trimestre de 2025,3.94,Dado provisório
+1108,Lourinhã,Oeste,26240,10701,17777,179.0,1979.0,3.1,1703.3,742.1,961.2,1.º Trimestre de 2025,7.14,Dado provisório
+1015,Pombal,Região de Leiria,51170,20860,33888,82.0,1136.0,0.43,2558.6,749.8,1808.8,1.º Trimestre de 2025,5.92,Dado provisório
+1303,Felgueiras,Tâmega e Sousa,55848,19900,25230,481.0,1094.0,0.24,1692.8,337.9,1354.9,1.º Trimestre de 2025,3.94,Dado provisório
+1103,Azambuja,Lezíria do Tejo,21421,8356,11967,81.0,1650.0,0.31,1106.5,448.3,658.2,1.º Trimestre de 2025,6.06,Dado provisório
+1703,Chaves,Alto Tâmega e Barroso,37590,15904,28612,64.0,1151.0,0.45,1547.5,494.1,1053.4,1.º Trimestre de 2025,4.6,Dado provisório
+3105,Ponta do Sol,Região Autónoma da Madeira,8360,3194,4888,182.0,1797.0,,445.8,,,1.º Trimestre de 2025,10.44,Dado provisório
+4205,Ribeira Grande,Região Autónoma dos Açores,31388,9668,11741,174.0,1425.0,,780.3,250.7,529.6,1.º Trimestre de 2025,5.4,Dado provisório
+3104,Machico,Região Autónoma da Madeira,19593,7285,9954,288.0,1904.0,,1155.4,473.8,681.6,1.º Trimestre de 2025,10.44,Dado provisório
+0503,Covilhã,Beiras e Serra da Estrela,46455,20270,35628,84.0,1114.0,0.77,2695.9,924.5,1771.4,1.º Trimestre de 2025,4.42,Dado provisório
+1714,Vila Real,Douro,49571,19770,30819,131.0,1519.0,0.62,2742.5,933.5,1809.0,1.º Trimestre de 2025,4.42,Dado provisório
+0118,Vagos,Região de Aveiro,22886,8729,13323,139.0,1684.0,0.53,1708.4,615.5,1092.9,1.º Trimestre de 2025,6.43,Dado provisório
+0116,São João da Madeira,Área Metropolitana do Porto,22143,9017,10601,2768.0,1678.0,0.17,924.0,361.2,562.8,1.º Trimestre de 2025,9.12,Dado provisório
+1403,Almeirim,Lezíria do Tejo,22012,9025,12139,99.0,1463.0,0.2,971.6,383.1,588.5,1.º Trimestre de 2025,6.06,Dado provisório
+0307,Fafe,Ave,48497,18364,26374,221.0,1263.0,0.21,1830.1,440.0,1390.1,1.º Trimestre de 2025,5.43,Dado provisório
+0104,Arouca,Área Metropolitana do Porto,21146,7603,11157,64.0,1057.0,1.29,481.1,133.8,347.3,1.º Trimestre de 2025,9.12,Dado provisório
+0108,Estarreja,Região de Aveiro,26213,9824,12983,243.0,1296.0,0.22,1046.8,349.6,697.2,1.º Trimestre de 2025,6.43,Dado provisório
+0102,Albergaria-a-Velha,Região de Aveiro,24840,9654,12523,156.0,1322.0,0.35,1060.8,366.0,694.7,1.º Trimestre de 2025,6.43,Dado provisório
+4302,Vila da Praia da Vitória,Região Autónoma dos Açores,19463,7508,9751,121.0,1332.0,,635.2,269.4,365.8,1.º Trimestre de 2025,5.4,Dado provisório
+0314,Vizela,Ave,23896,8536,9832,956.0,1423.0,0.19,707.5,175.0,532.5,1.º Trimestre de 2025,5.43,Dado provisório
+1419,Torres Novas,Médio Tejo,34111,14174,20974,126.0,1058.0,0.21,1296.1,411.7,884.4,1.º Trimestre de 2025,6.0,Dado provisório
+3109,Santana,Região Autónoma da Madeira,6553,2681,4885,69.0,1333.0,,240.4,,,1.º Trimestre de 2025,10.44,Dado provisório
+1816,São Pedro do Sul,Viseu Dão Lafões,15137,6228,11707,43.0,909.0,1.21,792.5,301.6,490.9,1.º Trimestre de 2025,5.43,Dado provisório
+4201,Lagoa (R.A.A.),Região Autónoma dos Açores,14189,4486,5307,308.0,1696.0,,149.8,58.3,91.5,1.º Trimestre de 2025,5.4,Dado provisório
+4301,Angra do Heroísmo,Região Autónoma dos Açores,33771,12732,15575,141.0,1251.0,,856.3,252.4,603.9,1.º Trimestre de 2025,5.4,Dado provisório
+1010,Marinha Grande,Região de Leiria,39024,16112,22012,209.0,1435.0,0.76,2836.8,902.5,1934.3,1.º Trimestre de 2025,5.92,Dado provisório
+3101,Calheta (R.A.M.),Região Autónoma da Madeira,10915,4383,7630,97.0,1637.0,,661.8,295.4,366.4,1.º Trimestre de 2025,10.44,Dado provisório
+1102,Arruda dos Vinhos,Oeste,13992,5298,6698,179.0,2070.0,0.15,452.9,177.1,275.8,1.º Trimestre de 2025,7.14,Dado provisório
+0114,Oliveira do Bairro,Região de Aveiro,23132,8708,11443,266.0,1337.0,0.13,1183.5,404.1,779.5,1.º Trimestre de 2025,6.43,Dado provisório
+1601,Arcos de Valdevez,Alto Minho,20718,8764,17795,46.0,943.0,1.7,425.0,137.1,287.9,1.º Trimestre de 2025,5.91,Dado provisório
+0812,São Brás de Alportel,Algarve,11248,4651,6875,74.0,2301.0,2.53,532.9,213.3,319.6,1.º Trimestre de 2025,9.92,Dado provisório
+1406,Cartaxo,Lezíria do Tejo,23186,9553,13228,147.0,1486.0,0.41,1204.4,374.8,829.6,1.º Trimestre de 2025,6.06,Dado provisório
+1012,Óbidos,Oeste,11922,4815,9224,84.0,2160.0,8.13,869.9,440.0,429.9,1.º Trimestre de 2025,7.14,Dado provisório
+0103,Anadia,Região de Aveiro,27532,10832,14973,127.0,856.0,0.51,1292.3,380.2,912.1,1.º Trimestre de 2025,6.43,Dado provisório
+0804,Castro Marim,Algarve,6439,2778,8507,21.0,2406.0,5.75,512.2,308.5,203.7,1.º Trimestre de 2025,9.92,Dado provisório
+4602,Madalena,Região Autónoma dos Açores,6319,2376,3620,43.0,1025.0,,269.6,55.8,213.8,1.º Trimestre de 2025,5.4,Dado provisório
+0803,Aljezur,Algarve,6045,2675,5942,19.0,3288.0,23.36,675.5,452.0,223.5,1.º Trimestre de 2025,9.92,Dado provisório
+0119,Vale de Cambra,Área Metropolitana do Porto,21269,8431,11922,145.0,1250.0,0.53,581.4,164.9,416.6,1.º Trimestre de 2025,9.12,Dado provisório
+4206,Vila Franca do Campo,Região Autónoma dos Açores,10323,3343,4267,132.0,1500.0,,214.4,,,1.º Trimestre de 2025,5.4,Dado provisório
+0602,Cantanhede,Região de Coimbra,34212,13722,21008,87.0,1108.0,0.15,1194.5,403.5,791.0,1.º Trimestre de 2025,6.81,Dado provisório
+1501,Alcácer do Sal,Alentejo Litoral,11112,4709,8867,7.0,1796.0,3.45,341.7,155.6,186.1,1.º Trimestre de 2025,8.06,Dado provisório
+0815,Vila do Bispo,Algarve,5717,2552,5936,32.0,3189.0,19.58,766.0,510.0,256.0,1.º Trimestre de 2025,9.92,Dado provisório
+3110,São Vicente,Região Autónoma da Madeira,4865,2013,3783,62.0,1289.0,,234.6,,,1.º Trimestre de 2025,10.44,Dado provisório
+1804,Cinfães,Tâmega e Sousa,17730,6778,12136,74.0,500.0,0.43,386.0,107.1,278.8,1.º Trimestre de 2025,3.94,Dado provisório
+1604,Monção,Alto Minho,17816,7482,13849,84.0,1200.0,0.79,630.7,256.6,374.1,1.º Trimestre de 2025,5.91,Dado provisório
+1602,Caminha,Alto Minho,15797,6372,14361,115.0,1606.0,4.96,774.2,299.3,474.9,1.º Trimestre de 2025,5.91,Dado provisório
+1409,Coruche,Lezíria do Tejo,17355,7434,11983,16.0,1326.0,0.43,317.8,159.1,158.7,1.º Trimestre de 2025,6.06,Dado provisório
+0310,Terras de Bouro,Cávado,6358,2394,4863,23.0,1042.0,10.71,150.6,,,1.º Trimestre de 2025,6.95,Dado provisório
+0213,Serpa,Baixo Alentejo,13757,5680,10478,12.0,691.0,0.46,438.9,110.8,328.1,1.º Trimestre de 2025,5.5,Dado provisório
+0502,Castelo Branco,Beira Baixa,52272,22639,39618,36.0,966.0,0.19,2934.2,740.2,2193.9,1.º Trimestre de 2025,4.59,Dado provisório
+1414,Rio Maior,Lezíria do Tejo,21004,8454,12239,77.0,1233.0,0.51,2073.5,689.5,1384.0,1.º Trimestre de 2025,6.06,Dado provisório
+0309,Póvoa de Lanhoso,Ave,21775,7923,12476,161.0,1308.0,0.7,1466.1,390.3,1075.8,1.º Trimestre de 2025,5.43,Dado provisório
+1821,Tondela,Viseu Dão Lafões,25910,10519,17573,70.0,771.0,0.3,989.8,305.1,684.6,1.º Trimestre de 2025,5.43,Dado provisório
+0907,Guarda,Beiras e Serra da Estrela,40117,16383,28416,56.0,950.0,0.38,1141.5,261.2,880.3,1.º Trimestre de 2025,4.42,Dado provisório
+0402,Bragança,Terras de Trás-os-Montes,34582,14297,25698,29.0,1134.0,0.97,1948.0,528.4,1419.6,1.º Trimestre de 2025,3.67,Dado provisório
+1410,Entroncamento,Médio Tejo,20141,8354,10900,1439.0,1536.0,0.06,2568.4,1049.7,1518.7,1.º Trimestre de 2025,6.0,Dado provisório
+0504,Fundão,Beiras e Serra da Estrela,26503,11572,22496,38.0,774.0,0.71,1237.0,300.3,936.6,1.º Trimestre de 2025,4.42,Dado provisório
+1805,Lamego,Douro,24312,9653,16659,147.0,914.0,0.72,706.7,192.6,514.1,1.º Trimestre de 2025,4.42,Dado provisório
+1401,Abrantes,Médio Tejo,34329,14798,25132,48.0,908.0,0.48,1544.3,471.2,1073.1,1.º Trimestre de 2025,6.0,Dado provisório
+1302,Baião,Tâmega e Sousa,17534,6704,11875,100.0,778.0,1.22,266.5,63.0,203.5,1.º Trimestre de 2025,3.94,Dado provisório
+1608,Valença,Alto Minho,13623,5444,8500,116.0,1012.0,1.21,1292.1,439.0,853.1,1.º Trimestre de 2025,5.91,Dado provisório
+1415,Salvaterra de Magos,Lezíria do Tejo,21607,8541,11863,89.0,1712.0,0.35,1131.9,354.8,777.1,1.º Trimestre de 2025,6.06,Dado provisório
+3201,Porto Santo,Região Autónoma da Madeira,5149,2165,4550,120.0,2409.0,,775.7,313.5,462.2,1.º Trimestre de 2025,10.44,Dado provisório
+0112,Murtosa,Região de Aveiro,10476,4052,7801,144.0,1355.0,1.46,308.5,117.0,191.5,1.º Trimestre de 2025,6.43,Dado provisório
+1112,Sobral de Monte Agraço,Oeste,10540,4075,5463,203.0,1860.0,0.42,751.4,283.3,468.1,1.º Trimestre de 2025,7.14,Dado provisório
+1708,Peso da Régua,Douro,14540,5816,9361,153.0,1080.0,1.9,203.6,53.7,149.9,1.º Trimestre de 2025,4.42,Dado provisório
+0301,Amares,Cávado,18595,6574,10122,227.0,1392.0,1.16,878.2,292.3,585.8,1.º Trimestre de 2025,6.95,Dado provisório
+0305,Celorico de Basto,Tâmega e Sousa,17643,6612,10902,97.0,813.0,1.53,348.0,74.2,273.8,1.º Trimestre de 2025,3.94,Dado provisório
+0311,Vieira do Minho,Ave,11955,4562,8002,55.0,1070.0,4.55,332.6,121.6,211.0,1.º Trimestre de 2025,5.43,Dado provisório
+0304,Cabeceiras de Basto,Ave,15558,5618,9769,64.0,880.0,1.46,257.1,63.3,193.8,1.º Trimestre de 2025,5.43,Dado provisório
+0407,Mirandela,Terras de Trás-os-Montes,21384,8897,15394,32.0,973.0,0.31,453.1,106.2,346.9,1.º Trimestre de 2025,3.67,Dado provisório
+0210,Moura,Baixo Alentejo,13258,5382,10328,14.0,686.0,0.39,309.8,138.9,170.9,1.º Trimestre de 2025,5.5,Dado provisório
+1005,Bombarral,Oeste,12746,5269,8076,140.0,1548.0,1.02,1022.1,419.1,603.0,1.º Trimestre de 2025,7.14,Dado provisório
+1705,Mondim de Basto,Ave,6410,2526,4582,37.0,852.0,2.14,211.3,44.8,166.5,1.º Trimestre de 2025,5.43,Dado provisório
+1706,Montalegre,Alto Tâmega e Barroso,9261,3943,10896,12.0,607.0,1.57,86.3,,,1.º Trimestre de 2025,4.6,Dado provisório
+0106,Castelo de Paiva,Tâmega e Sousa,15586,5608,7639,136.0,962.0,1.23,349.6,68.0,281.6,1.º Trimestre de 2025,3.94,Dado provisório
+4204,Povoação,Região Autónoma dos Açores,5791,2139,3575,55.0,1277.0,,93.6,,,1.º Trimestre de 2025,5.4,Dado provisório
+0509,Sertã,Beira Baixa,14769,6327,12068,33.0,852.0,0.5,645.3,160.0,485.2,1.º Trimestre de 2025,4.59,Dado provisório
+1213,Ponte de Sor,Alto Alentejo,15248,6350,10514,18.0,902.0,1.22,308.3,90.2,218.1,1.º Trimestre de 2025,4.22,Dado provisório
+1104,Cadaval,Oeste,13372,5463,8822,76.0,1398.0,0.6,722.0,239.8,482.2,1.º Trimestre de 2025,7.14,Dado provisório
+0614,Penela,Região de Coimbra,5440,2248,4364,40.0,759.0,1.26,278.3,81.7,196.7,1.º Trimestre de 2025,6.81,Dado provisório
+0706,Montemor-o-Novo,Alentejo Central,15799,6624,10374,13.0,1429.0,0.99,661.6,173.8,487.8,1.º Trimestre de 2025,4.87,Dado provisório
+0610,Montemor-o-Velho,Região de Coimbra,24571,9561,13295,107.0,1109.0,0.27,579.2,188.9,390.3,1.º Trimestre de 2025,6.81,Dado provisório
+1207,Elvas,Alto Alentejo,20730,8579,13411,33.0,923.0,1.01,672.2,171.6,500.6,1.º Trimestre de 2025,4.22,Dado provisório
+1701,Alijó,Douro,10486,4395,8672,35.0,492.0,1.04,61.3,11.6,49.7,1.º Trimestre de 2025,4.42,Dado provisório
+0802,Alcoutim,Algarve,2523,1217,3595,4.0,951.0,1.39,16.9,,,1.º Trimestre de 2025,9.92,Dado provisório
+0611,Oliveira do Hospital,Região de Coimbra,19413,7838,13914,83.0,729.0,0.89,627.9,147.3,480.6,1.º Trimestre de 2025,6.81,Dado provisório
+1008,Figueiró dos Vinhos,Região de Leiria,5281,2364,4892,31.0,639.0,1.39,179.4,46.8,132.6,1.º Trimestre de 2025,5.92,Dado provisório
+1404,Alpiarça,Lezíria do Tejo,6975,2885,4013,73.0,1250.0,0.45,478.6,129.8,348.9,1.º Trimestre de 2025,6.06,Dado provisório
+1016,Porto de Mós,Região de Leiria,23202,9283,13200,89.0,1156.0,0.86,1117.7,299.2,818.4,1.º Trimestre de 2025,5.92,Dado provisório
+1813,Resende,Tâmega e Sousa,10051,3910,7702,82.0,647.0,1.12,102.4,,,1.º Trimestre de 2025,3.94,Dado provisório
+0405,Macedo de Cavaleiros,Terras de Trás-os-Montes,14251,6108,11778,20.0,797.0,0.65,272.2,60.9,211.3,1.º Trimestre de 2025,3.67,Dado provisório
+1712,Valpaços,Alto Tâmega e Barroso,14701,6471,13625,27.0,650.0,0.17,237.9,60.6,177.3,1.º Trimestre de 2025,4.6,Dado provisório
+3106,Porto Moniz,Região Autónoma da Madeira,2517,1086,2023,30.0,1412.0,,199.4,,,1.º Trimestre de 2025,10.44,Dado provisório
+0912,Seia,Beiras e Serra da Estrela,21755,9177,17621,50.0,699.0,1.76,473.1,90.6,382.5,1.º Trimestre de 2025,4.42,Dado provisório
+0615,Soure,Região de Coimbra,17261,7203,11245,65.0,852.0,0.22,338.1,87.6,250.5,1.º Trimestre de 2025,6.81,Dado provisório
+0604,Condeixa-a-Nova,Região de Coimbra,16732,6341,8385,120.0,1524.0,0.37,427.2,121.1,306.1,1.º Trimestre de 2025,6.81,Dado provisório
+0712,Vendas Novas,Alentejo Central,11245,4671,6417,51.0,1533.0,0.28,839.0,314.1,524.9,1.º Trimestre de 2025,4.87,Dado provisório
+4701,Horta,Região Autónoma dos Açores,14331,5661,7385,83.0,1252.0,,610.3,120.5,489.8,1.º Trimestre de 2025,5.4,Dado provisório
+4202,Nordeste,Região Autónoma dos Açores,4368,1679,2623,43.0,1098.0,,63.7,,,1.º Trimestre de 2025,5.4,Dado provisório
+1811,Penalva do Castelo,Viseu Dão Lafões,7333,2899,5649,55.0,400.0,0.25,48.1,10.8,37.3,1.º Trimestre de 2025,5.43,Dado provisório
+1806,Mangualde,Viseu Dão Lafões,18303,7397,12805,84.0,694.0,0.18,750.9,178.8,572.2,1.º Trimestre de 2025,5.43,Dado provisório
+1709,Ribeira de Pena,Alto Tâmega e Barroso,5884,2410,5043,27.0,385.0,0.93,99.9,,,1.º Trimestre de 2025,4.6,Dado provisório
+1606,Ponte da Barca,Alto Minho,11044,4382,8350,61.0,1173.0,1.4,227.7,58.1,169.6,1.º Trimestre de 2025,5.91,Dado provisório
+0209,Mértola,Baixo Alentejo,6206,2891,8664,5.0,704.0,1.27,87.3,,,1.º Trimestre de 2025,5.5,Dado provisório
+1803,Castro Daire,Viseu Dão Lafões,13736,5631,12917,36.0,669.0,0.82,211.1,63.4,147.8,1.º Trimestre de 2025,5.43,Dado provisório
+0111,Mealhada,Região de Coimbra,19348,7657,10386,174.0,1133.0,0.34,515.2,125.4,389.8,1.º Trimestre de 2025,6.81,Dado provisório
+1214,Portalegre,Alto Alentejo,22340,9556,14649,50.0,1037.0,0.56,779.1,154.9,624.2,1.º Trimestre de 2025,4.22,Dado provisório
+1413,Mação,Médio Tejo,6402,2829,6690,16.0,348.0,0.79,134.9,17.5,117.4,1.º Trimestre de 2025,6.0,Dado provisório
+0616,Tábua,Região de Coimbra,11160,4515,8688,56.0,751.0,0.96,533.1,133.2,399.8,1.º Trimestre de 2025,6.81,Dado provisório
+1004,Batalha,Região de Leiria,15557,6128,8476,151.0,1366.0,0.81,611.2,209.8,401.4,1.º Trimestre de 2025,5.92,Dado provisório
+1810,Oliveira de Frades,Viseu Dão Lafões,9506,3683,5980,66.0,975.0,0.94,658.1,142.6,515.5,1.º Trimestre de 2025,5.43,Dado provisório
+0201,Aljustrel,Baixo Alentejo,8874,3730,5869,19.0,833.0,0.36,369.8,135.5,234.3,1.º Trimestre de 2025,5.5,Dado provisório
+1713,Vila Pouca de Aguiar,Alto Tâmega e Barroso,11812,4994,10279,27.0,736.0,0.14,289.2,64.8,224.4,1.º Trimestre de 2025,4.6,Dado provisório
+0606,Góis,Região de Coimbra,3811,1637,5041,14.0,614.0,1.31,100.0,,,1.º Trimestre de 2025,6.81,Dado provisório
+1815,São João da Pesqueira,Douro,6775,2757,5641,25.0,491.0,0.98,74.1,22.9,51.2,1.º Trimestre de 2025,4.42,Dado provisório
+0609,Miranda do Corvo,Região de Coimbra,12002,4766,7262,95.0,887.0,1.07,371.6,122.8,248.8,1.º Trimestre de 2025,6.81,Dado provisório
+0709,Portel,Alentejo Central,5747,2375,4243,10.0,785.0,1.18,27.5,,,1.º Trimestre de 2025,4.87,Dado provisório
+0607,Lousã,Região de Coimbra,17006,7025,10454,123.0,1333.0,1.61,833.0,223.8,609.3,1.º Trimestre de 2025,6.81,Dado provisório
+0403,Carrazeda de Ansiães,Douro,5490,2408,5328,20.0,308.0,0.53,57.9,,,1.º Trimestre de 2025,4.42,Dado provisório
+0202,Almodôvar,Baixo Alentejo,6712,2878,5579,9.0,950.0,0.54,227.9,58.0,169.8,1.º Trimestre de 2025,5.5,Dado provisório
+1411,Ferreira do Zêzere,Médio Tejo,7800,3282,7506,41.0,803.0,1.27,367.8,97.3,270.5,1.º Trimestre de 2025,6.0,Dado provisório
+1711,Santa Marta de Penaguião,Douro,6100,2438,4652,88.0,544.0,0.56,35.1,,,1.º Trimestre de 2025,4.42,Dado provisório
+0612,Pampilhosa da Serra,Região de Coimbra,4082,1933,5599,10.0,324.0,0.64,22.0,,,1.º Trimestre de 2025,6.81,Dado provisório
+1013,Pedrógão Grande,Região de Leiria,3390,1524,3564,26.0,616.0,0.79,244.3,75.8,168.5,1.º Trimestre de 2025,5.92,Dado provisório
+1702,Boticas,Alto Tâmega e Barroso,5000,2057,4753,16.0,631.0,0.29,36.8,,,1.º Trimestre de 2025,4.6,Dado provisório
+0701,Alandroal,Alentejo Central,5014,2180,4420,9.0,717.0,1.15,100.4,,,1.º Trimestre de 2025,4.87,Dado provisório
+4101,Vila do Porto,Região Autónoma dos Açores,5406,2166,3646,56.0,1383.0,,200.3,,,1.º Trimestre de 2025,5.4,Dado provisório
+0601,Arganil,Região de Coimbra,11065,4694,10840,33.0,680.0,1.52,408.5,95.9,312.6,1.º Trimestre de 2025,6.81,Dado provisório
+1801,Armamar,Douro,5678,2264,4848,49.0,471.0,1.88,211.5,,,1.º Trimestre de 2025,4.42,Dado provisório
+1807,Moimenta da Beira,Douro,9410,3783,7909,43.0,588.0,0.09,499.8,99.0,400.8,1.º Trimestre de 2025,4.42,Dado provisório
+0212,Ourique,Baixo Alentejo,4839,2171,4288,7.0,911.0,1.28,208.7,,,1.º Trimestre de 2025,5.5,Dado provisório
+0208,Ferreira do Alentejo,Baixo Alentejo,7684,3187,5247,12.0,776.0,0.4,965.3,351.2,614.1,1.º Trimestre de 2025,5.5,Dado provisório
+0809,Monchique,Algarve,5462,2503,4677,14.0,1636.0,2.14,322.1,,,1.º Trimestre de 2025,9.92,Dado provisório
+4401,Santa Cruz da Graciosa,Região Autónoma dos Açores,4090,1597,2889,67.0,428.0,,19.9,,,1.º Trimestre de 2025,5.4,Dado provisório
+0608,Mira,Região de Coimbra,12113,4941,8851,98.0,1472.0,1.51,513.2,184.8,328.3,1.º Trimestre de 2025,6.81,Dado provisório
+1824,Vouzela,Viseu Dão Lafões,9580,3763,6716,49.0,680.0,0.98,248.4,85.8,162.6,1.º Trimestre de 2025,5.43,Dado provisório
+1412,Golegã,Lezíria do Tejo,5400,2265,3487,64.0,1108.0,1.2,197.8,43.9,154.0,1.º Trimestre de 2025,6.06,Dado provisório
+1605,Paredes de Coura,Alto Minho,8632,3426,6333,63.0,842.0,2.53,166.1,41.1,125.1,1.º Trimestre de 2025,5.91,Dado provisório
+1820,Tarouca,Douro,7363,3020,6243,74.0,707.0,0.66,363.0,62.5,300.5,1.º Trimestre de 2025,4.42,Dado provisório
+4501,Calheta (R.A.A.),Região Autónoma dos Açores,3437,1432,2423,27.0,680.0,,87.5,,,1.º Trimestre de 2025,5.4,Dado provisório
+0505,Idanha-a-Nova,Beira Baixa,8355,3823,12323,6.0,412.0,0.58,86.7,27.9,58.8,1.º Trimestre de 2025,4.59,Dado provisório
+0214,Vidigueira,Baixo Alentejo,5175,2119,3850,16.0,700.0,1.06,190.9,54.3,136.6,1.º Trimestre de 2025,5.5,Dado provisório
+4601,Lajes do Pico,Região Autónoma dos Açores,4340,1667,3238,28.0,1079.0,,168.7,,,1.º Trimestre de 2025,5.4,Dado provisório
+0704,Estremoz,Alentejo Central,12680,5428,9372,25.0,846.0,0.82,152.5,31.3,121.2,1.º Trimestre de 2025,4.87,Dado provisório
+1610,Vila Nova de Cerveira,Alto Minho,8921,3524,6214,83.0,1037.0,2.09,468.1,120.7,347.3,1.º Trimestre de 2025,5.91,Dado provisório
+1402,Alcanena,Médio Tejo,12472,5219,8025,98.0,820.0,0.22,549.4,124.4,425.0,1.º Trimestre de 2025,6.0,Dado provisório
+1822,Vila Nova de Paiva,Viseu Dão Lafões,4662,1919,4646,26.0,374.0,0.32,196.4,47.6,148.8,1.º Trimestre de 2025,5.43,Dado provisório
+0702,Arraiolos,Alentejo Central,6606,2791,4758,10.0,1195.0,1.05,209.3,41.2,168.1,1.º Trimestre de 2025,4.87,Dado provisório
+1003,Ansião,Região de Leiria,11642,4817,8537,66.0,701.0,1.01,536.5,135.7,400.7,1.º Trimestre de 2025,5.92,Dado provisório
+1007,Castanheira de Pêra,Região de Leiria,2645,1178,2683,39.0,659.0,2.01,107.5,29.2,78.3,1.º Trimestre de 2025,5.92,Dado provisório
+0901,Aguiar da Beira,Viseu Dão Lafões,5231,2109,5032,25.0,410.0,0.34,50.1,9.1,41.0,1.º Trimestre de 2025,5.43,Dado provisório
+0412,Vinhais,Terras de Trás-os-Montes,7768,3428,7211,11.0,323.0,0.5,18.4,,,1.º Trimestre de 2025,3.67,Dado provisório
+1817,Sátão,Viseu Dão Lafões,11030,4354,9445,55.0,703.0,0.21,463.4,100.1,363.3,1.º Trimestre de 2025,5.43,Dado provisório
+0117,Sever do Vouga,Região de Aveiro,11063,4451,7106,85.0,769.0,0.97,611.3,122.4,488.9,1.º Trimestre de 2025,6.43,Dado provisório
+0408,Mogadouro,Terras de Trás-os-Montes,8301,3625,7324,11.0,342.0,0.76,72.3,12.8,59.5,1.º Trimestre de 2025,3.67,Dado provisório
+1417,Sardoal,Médio Tejo,3513,1470,2879,38.0,634.0,0.87,180.7,,,1.º Trimestre de 2025,6.0,Dado provisório
+1818,Sernancelhe,Douro,5692,2326,4624,25.0,245.0,0.78,137.6,,,1.º Trimestre de 2025,4.42,Dado provisório
+1809,Nelas,Viseu Dão Lafões,13119,5311,8843,104.0,807.0,0.47,573.1,149.5,423.6,1.º Trimestre de 2025,5.43,Dado provisório
+1819,Tabuaço,Douro,5034,2086,4330,38.0,589.0,1.04,61.9,,,1.º Trimestre de 2025,4.42,Dado provisório
+4603,São Roque do Pico,Região Autónoma dos Açores,3220,1303,2298,23.0,1568.0,,196.9,,,1.º Trimestre de 2025,5.4,Dado provisório
+0911,Sabugal,Beiras e Serra da Estrela,11280,4996,15638,14.0,402.0,0.46,36.9,8.5,28.5,1.º Trimestre de 2025,4.42,Dado provisório
+1710,Sabrosa,Douro,5548,2271,4815,35.0,825.0,0.81,108.7,,,1.º Trimestre de 2025,4.42,Dado provisório
+1603,Melgaço,Alto Minho,7773,3432,7836,33.0,710.0,0.51,58.3,12.9,45.4,1.º Trimestre de 2025,5.91,Dado provisório
+1814,Santa Comba Dão,Viseu Dão Lafões,10641,4338,7151,95.0,720.0,0.43,412.6,101.1,311.4,1.º Trimestre de 2025,5.43,Dado provisório
+1802,Carregal do Sal,Viseu Dão Lafões,9038,3740,6726,77.0,674.0,0.16,563.2,130.3,432.9,1.º Trimestre de 2025,5.43,Dado provisório
+0410,Vila Flor,Terras de Trás-os-Montes,6050,2586,5330,23.0,476.0,0.34,57.3,7.7,49.7,1.º Trimestre de 2025,3.67,Dado provisório
+0510,Vila de Rei,Beira Baixa,3279,1292,3027,17.0,609.0,1.35,84.1,13.7,70.4,1.º Trimestre de 2025,4.59,Dado provisório
+0613,Penacova,Região de Coimbra,13113,5285,8376,60.0,594.0,0.91,114.4,22.0,92.4,1.º Trimestre de 2025,6.81,Dado provisório
+0906,Gouveia,Beiras e Serra da Estrela,12222,5222,11165,41.0,500.0,0.87,243.4,43.5,199.9,1.º Trimestre de 2025,4.42,Dado provisório
+0910,Pinhel,Beiras e Serra da Estrela,8092,3558,8098,17.0,476.0,0.31,111.3,11.5,99.8,1.º Trimestre de 2025,4.42,Dado provisório
+0913,Trancoso,Beiras e Serra da Estrela,8413,3658,8529,23.0,469.0,0.53,167.3,26.2,141.1,1.º Trimestre de 2025,4.42,Dado provisório
+0904,Figueira de Castelo Rodrigo,Beiras e Serra da Estrela,5148,2169,5467,10.0,263.0,0.55,11.1,,,1.º Trimestre de 2025,4.42,Dado provisório
+0207,Cuba,Baixo Alentejo,4373,1717,2956,25.0,657.0,1.15,7.2,6.2,1.0,1.º Trimestre de 2025,5.5,Dado provisório
+0508,Proença-a-Nova,Beira Baixa,7167,3130,6537,18.0,569.0,1.01,193.9,34.0,159.9,1.º Trimestre de 2025,4.59,Dado provisório
+1704,Mesão Frio,Douro,3547,1385,2383,131.0,536.0,2.35,56.3,,,1.º Trimestre de 2025,4.42,Dado provisório
+1707,Murça,Douro,5245,2223,4244,28.0,585.0,0.28,74.7,,,1.º Trimestre de 2025,4.42,Dado provisório
+0909,Mêda,Beiras e Serra da Estrela,4630,2071,5059,16.0,411.0,0.45,21.9,4.2,17.7,1.º Trimestre de 2025,4.42,Dado provisório
+0711,Reguengos de Monsaraz,Alentejo Central,9871,4057,6592,21.0,1094.0,4.25,414.7,106.1,308.6,1.º Trimestre de 2025,4.87,Dado provisório
+0713,Viana do Alentejo,Alentejo Central,5318,2127,3583,13.0,903.0,0.47,206.6,25.1,181.5,1.º Trimestre de 2025,4.87,Dado provisório
+1204,Campo Maior,Alto Alentejo,8042,3191,5134,33.0,691.0,0.33,89.7,9.0,80.6,1.º Trimestre de 2025,4.22,Dado provisório
+0903,Celorico da Beira,Beiras e Serra da Estrela,6583,2822,6310,27.0,494.0,0.52,185.0,24.2,160.8,1.º Trimestre de 2025,4.42,Dado provisório
+0914,Vila Nova de Foz Côa,Douro,6304,2819,6516,16.0,467.0,0.75,88.3,12.4,76.0,1.º Trimestre de 2025,4.42,Dado provisório
+0617,Vila Nova de Poiares,Região de Coimbra,6803,2793,4433,81.0,945.0,0.47,526.4,120.9,405.5,1.º Trimestre de 2025,6.81,Dado provisório
+1407,Chamusca,Lezíria do Tejo,8530,3704,6024,11.0,833.0,0.37,256.4,47.2,209.2,1.º Trimestre de 2025,6.06,Dado provisório
+4502,Velas,Região Autónoma dos Açores,4936,2027,3259,42.0,895.0,,168.2,52.8,115.5,1.º Trimestre de 2025,5.4,Dado provisório
+0409,Torre de Moncorvo,Douro,6826,3190,7303,13.0,338.0,1.03,68.1,10.9,57.2,1.º Trimestre de 2025,4.42,Dado provisório
+0707,Mora,Alentejo Central,4135,1816,3826,9.0,994.0,0.68,73.7,,,1.º Trimestre de 2025,4.87,Dado provisório
+1002,Alvaiázere,Região de Leiria,6238,2752,5717,39.0,644.0,1.03,308.7,73.0,235.7,1.º Trimestre de 2025,5.92,Dado provisório
+0507,Penamacor,Beira Baixa,4768,2339,6839,8.0,408.0,0.73,109.4,,,1.º Trimestre de 2025,4.59,Dado provisório
+4802,Santa Cruz das Flores,Região Autónoma dos Açores,2020,827,1180,28.0,,,34.2,,,1.º Trimestre de 2025,5.4,Dado provisório
+0506,Oleiros,Beira Baixa,4904,2284,5047,10.0,487.0,0.48,133.8,,,1.º Trimestre de 2025,4.59,Dado provisório
+0902,Almeida,Beiras e Serra da Estrela,5887,2624,6741,11.0,321.0,0.5,58.0,6.4,51.6,1.º Trimestre de 2025,4.42,Dado provisório
+0905,Fornos de Algodres,Beiras e Serra da Estrela,4403,1851,3977,34.0,464.0,0.91,58.1,,,1.º Trimestre de 2025,4.42,Dado provisório
+0710,Redondo,Alentejo Central,6286,2638,4557,17.0,899.0,1.36,126.3,27.7,98.6,1.º Trimestre de 2025,4.87,Dado provisório
+0501,Belmonte,Beiras e Serra da Estrela,6205,2621,5081,52.0,619.0,1.0,179.8,24.6,155.2,1.º Trimestre de 2025,4.42,Dado provisório
+0406,Miranda do Douro,Terras de Trás-os-Montes,6463,2801,5738,13.0,547.0,0.37,53.3,13.0,40.2,1.º Trimestre de 2025,3.67,Dado provisório
+0203,Alvito,Baixo Alentejo,2280,919,1749,9.0,920.0,1.43,53.8,,,1.º Trimestre de 2025,5.5,Dado provisório
+0404,Freixo de Espada à Cinta,Douro,3216,1356,3210,13.0,271.0,0.81,0.0,,,1.º Trimestre de 2025,4.42,Dado provisório
+1211,Monforte,Alto Alentejo,2992,1143,2345,7.0,499.0,0.47,76.3,,,1.º Trimestre de 2025,4.22,Dado provisório
+0206,Castro Verde,Baixo Alentejo,6873,2840,4878,12.0,810.0,0.55,164.9,39.8,125.1,1.º Trimestre de 2025,5.5,Dado provisório
+0708,Mourão,Alentejo Central,2351,928,1913,8.0,585.0,3.45,80.3,,,1.º Trimestre de 2025,4.87,Dado provisório
+0714,Vila Viçosa,Alentejo Central,7387,3194,4823,38.0,825.0,0.79,113.7,18.6,95.1,1.º Trimestre de 2025,4.87,Dado provisório
+1203,Avis,Alto Alentejo,3812,1635,3548,6.0,755.0,1.55,61.4,,,1.º Trimestre de 2025,4.22,Dado provisório
+1212,Nisa,Alto Alentejo,5952,2656,7147,10.0,500.0,0.7,96.0,,,1.º Trimestre de 2025,4.22,Dado provisório
+1808,Mortágua,Região de Coimbra,8963,3709,6203,36.0,736.0,0.44,260.5,50.3,210.1,1.º Trimestre de 2025,6.81,Dado provisório
+0411,Vimioso,Terras de Trás-os-Montes,4149,1898,4765,9.0,430.0,0.48,39.5,,,1.º Trimestre de 2025,3.67,Dado provisório
+4801,Lajes das Flores,Região Autónoma dos Açores,1408,605,1028,20.0,,,57.2,,,1.º Trimestre de 2025,5.4,Dado provisório
+1408,Constância,Médio Tejo,3798,1546,2194,47.0,851.0,1.32,170.1,65.8,104.3,1.º Trimestre de 2025,6.0,Dado provisório
+1420,Vila Nova da Barquinha,Médio Tejo,7016,2938,4079,140.0,1312.0,0.42,409.7,104.0,305.7,1.º Trimestre de 2025,6.0,Dado provisório
+0401,Alfândega da Fé,Terras de Trás-os-Montes,4324,1846,3873,13.0,418.0,0.7,22.7,,,1.º Trimestre de 2025,3.67,Dado provisório
+0703,Borba,Alentejo Central,6428,2660,4206,44.0,818.0,0.59,43.9,5.6,38.3,1.º Trimestre de 2025,4.87,Dado provisório
+1812,Penedono,Douro,2738,1159,2782,20.0,318.0,0.29,62.1,,,1.º Trimestre de 2025,4.42,Dado provisório
+0908,Manteigas,Beiras e Serra da Estrela,2909,1324,2751,24.0,397.0,2.44,71.6,13.4,58.2,1.º Trimestre de 2025,4.42,Dado provisório
+0204,Barrancos,Baixo Alentejo,1438,599,1280,9.0,499.0,0.39,8.2,,,1.º Trimestre de 2025,5.5,Dado provisório
+1202,Arronches,Alto Alentejo,2789,1162,2529,9.0,726.0,0.71,113.6,12.0,101.6,1.º Trimestre de 2025,4.22,Dado provisório
+1210,Marvão,Alto Alentejo,3021,1290,2960,19.0,639.0,2.94,2.0,2.0,0.0,1.º Trimestre de 2025,4.22,Dado provisório
+0511,Vila Velha de Ródão,Beira Baixa,3285,1453,3541,10.0,446.0,0.4,195.6,28.6,167.0,1.º Trimestre de 2025,4.59,Dado provisório
+1201,Alter do Chão,Alto Alentejo,3044,1288,3009,8.0,432.0,0.56,101.9,,,1.º Trimestre de 2025,4.22,Dado provisório
+1206,Crato,Alto Alentejo,3225,1386,3195,8.0,504.0,0.78,102.3,,,1.º Trimestre de 2025,4.22,Dado provisório
+1215,Sousel,Alto Alentejo,4360,1872,3674,16.0,695.0,0.73,125.0,18.9,106.1,1.º Trimestre de 2025,4.22,Dado provisório
+1209,Gavião,Alto Alentejo,3394,1468,3529,12.0,529.0,0.48,1.0,,,1.º Trimestre de 2025,4.22,Dado provisório
+1205,Castelo de Vide,Alto Alentejo,3116,1303,2908,12.0,705.0,2.51,15.4,,,1.º Trimestre de 2025,4.22,Dado provisório
+4901,Corvo,Região Autónoma dos Açores,384,155,204,23.0,,,10.9,,,1.º Trimestre de 2025,5.4,Dado provisório
+1208,Fronteira,Alto Alentejo,2858,1198,2565,11.0,564.0,1.17,59.6,,,1.º Trimestre de 2025,4.22,Dado provisório

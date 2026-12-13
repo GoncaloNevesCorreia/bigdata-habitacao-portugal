@@ -1,0 +1,27 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuracoes locais
+.vscode/
+.env
+.env.*
+
+# Catalogos SQLite gerados localmente
+data/iceberg/*.db
+data/iceberg/*.db-*
+
+# Ficheiros temporarios
+*.log
+*.tmp
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store

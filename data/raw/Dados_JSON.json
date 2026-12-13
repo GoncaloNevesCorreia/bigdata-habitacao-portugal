@@ -1,0 +1,289 @@
+[ {
+  "IndicadorCod" : "0012571",
+  "IndicadorDsg" : "Valor mediano das rendas de novos contratos de arrendamento de alojamentos familiares (Metodologia 2021 - €/ m²) por Localização geográfica (NUTS - 2024); Trimestral - INE, Estatísticas de Rendas da Habitação ao nível local",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012571&lingua=PT",
+  "DataExtracao" : "2026-12-06T14:54:34.185Z",
+  "DataUltimoAtualizacao" : "2025-06-27",
+  "UltimoPref" : "1.º Trimestre de 2025",
+  "Dados" : {
+    "1.º Trimestre de 2025" : [ {
+      "geocod" : "11E",
+      "geodsg" : "Terras de Trás-os-Montes",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "3,67 &",
+      "valor" : "3.67"
+    }, {
+      "geocod" : "11C",
+      "geodsg" : "Tâmega e Sousa",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "3,94 &",
+      "valor" : "3.94"
+    }, {
+      "geocod" : "1C3",
+      "geodsg" : "Alto Alentejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,22 &",
+      "valor" : "4.22"
+    }, {
+      "geocod" : "11D",
+      "geodsg" : "Douro",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,42 &",
+      "valor" : "4.42"
+    }, {
+      "geocod" : "196",
+      "geodsg" : "Beiras e Serra da Estrela",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,42 &",
+      "valor" : "4.42"
+    }, {
+      "geocod" : "195",
+      "geodsg" : "Beira Baixa",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,59 &",
+      "valor" : "4.59"
+    }, {
+      "geocod" : "11B",
+      "geodsg" : "Alto Tâmega e Barroso",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,60 &",
+      "valor" : "4.6"
+    }, {
+      "geocod" : "1C4",
+      "geodsg" : "Alentejo Central",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "4,87 &",
+      "valor" : "4.87"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Região Autónoma dos Açores",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,40 &",
+      "valor" : "5.4"
+    }, {
+      "geocod" : "20",
+      "geodsg" : "Região Autónoma dos Açores",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,40 &",
+      "valor" : "5.4"
+    }, {
+      "geocod" : "200",
+      "geodsg" : "Região Autónoma dos Açores",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,40 &",
+      "valor" : "5.4"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,43 &",
+      "valor" : "5.43"
+    }, {
+      "geocod" : "194",
+      "geodsg" : "Viseu Dão Lafões",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,43 &",
+      "valor" : "5.43"
+    }, {
+      "geocod" : "1C",
+      "geodsg" : "Alentejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,44 &",
+      "valor" : "5.44"
+    }, {
+      "geocod" : "1C2",
+      "geodsg" : "Baixo Alentejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,50 &",
+      "valor" : "5.5"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "Alto Minho",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,91 &",
+      "valor" : "5.91"
+    }, {
+      "geocod" : "19",
+      "geodsg" : "Centro",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,91 &",
+      "valor" : "5.91"
+    }, {
+      "geocod" : "193",
+      "geodsg" : "Região de Leiria",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "5,92 &",
+      "valor" : "5.92"
+    }, {
+      "geocod" : "1D2",
+      "geodsg" : "Médio Tejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,00 &",
+      "valor" : "6"
+    }, {
+      "geocod" : "1D3",
+      "geodsg" : "Lezíria do Tejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,06 &",
+      "valor" : "6.06"
+    }, {
+      "geocod" : "191",
+      "geodsg" : "Região de Aveiro",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,43 &",
+      "valor" : "6.43"
+    }, {
+      "geocod" : "1D",
+      "geodsg" : "Oeste e Vale do Tejo",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,51 &",
+      "valor" : "6.51"
+    }, {
+      "geocod" : "192",
+      "geodsg" : "Região de Coimbra",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,81 &",
+      "valor" : "6.81"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "6,95 &",
+      "valor" : "6.95"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "7,08 &",
+      "valor" : "7.08"
+    }, {
+      "geocod" : "1D1",
+      "geodsg" : "Oeste",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "7,14 &",
+      "valor" : "7.14"
+    }, {
+      "geocod" : "1C1",
+      "geodsg" : "Alentejo Litoral",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "8,06 &",
+      "valor" : "8.06"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "8,22 &",
+      "valor" : "8.22"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Continente",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "8,25 &",
+      "valor" : "8.25"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "9,12 &",
+      "valor" : "9.12"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Algarve",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "9,92 &",
+      "valor" : "9.92"
+    }, {
+      "geocod" : "150",
+      "geodsg" : "Algarve",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "9,92 &",
+      "valor" : "9.92"
+    }, {
+      "geocod" : "1B",
+      "geodsg" : "Península de Setúbal",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "10,24 &",
+      "valor" : "10.24"
+    }, {
+      "geocod" : "1B0",
+      "geodsg" : "Península de Setúbal",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "10,24 &",
+      "valor" : "10.24"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Região Autónoma da Madeira",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "10,44 &",
+      "valor" : "10.44"
+    }, {
+      "geocod" : "30",
+      "geodsg" : "Região Autónoma da Madeira",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "10,44 &",
+      "valor" : "10.44"
+    }, {
+      "geocod" : "300",
+      "geodsg" : "Região Autónoma da Madeira",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "10,44 &",
+      "valor" : "10.44"
+    }, {
+      "geocod" : "1A",
+      "geodsg" : "Grande Lisboa",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "13,16 &",
+      "valor" : "13.16"
+    }, {
+      "geocod" : "1A0",
+      "geodsg" : "Grande Lisboa",
+      "sinal_conv" : "&",
+      "sinal_conv_desc" : "Dado provisório",
+      "ind_string" : "13,16 &",
+      "valor" : "13.16"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]
