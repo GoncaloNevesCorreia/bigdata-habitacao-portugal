@@ -8,16 +8,16 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# Configuracoes locais
+# Configurações locais
 .vscode/
 .env
 .env.*
 
-# Catalogos SQLite gerados localmente
+# Catálogos SQLite gerados localmente
 data/iceberg/*.db
 data/iceberg/*.db-*
 
-# Ficheiros temporarios
+# Ficheiros temporários
 *.log
 *.tmp
 

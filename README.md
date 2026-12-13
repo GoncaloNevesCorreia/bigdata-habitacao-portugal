@@ -90,11 +90,31 @@ Os dois dicionários são documentação para leitura humana. O original explica
 
 ## 5. Instalação e configuração (Windows / PowerShell)
 
-Ambiente em que os componentes foram testados em 13/12/2026: Windows x64, WSL 2, Docker Desktop 4.102.0, Docker Engine 29.10.1, Docker Compose 5.8.1 e Python 3.14.8 (64 bits). O VS Code e Git são recomendados para desenvolvimento.
+Ambiente em que os componentes foram testados em 13/12/2026: Windows x64, WSL 2, Docker Desktop 4.102.0, Docker Engine 29.10.1, Docker Compose 5.8.1 e Python 3.14.8 (64 bits). O Git é necessário para clonar e atualizar o repositório. O Visual Studio Code é recomendado como ambiente de desenvolvimento.
 
 Instalar Python e Docker Desktop com backend WSL 2. Abrir Docker Desktop e confirmar que o motor está em execução. É necessário acesso à Internet para descarregar imagens Docker, bibliotecas e a extensão `httpfs` do DuckDB na primeira execução. As portas 9000, 8888 e 27017 devem estar livres.
 
-Extrair o projeto e abrir o terminal na raiz (a pasta que contém `scripts`, `docker` e `requirements.txt`).
+
+### 5.1. Clonar o repositório
+
+Para obter uma cópia local do projeto, executar:
+
+```powershell
+git clone https://github.com/GoncaloNevesCorreia/bigdata-habitacao-portugal.git
+cd bigdata-habitacao-portugal
+```
+
+O repositório é privado, pelo que é necessário possuir permissões de acesso no GitHub.
+
+Caso o repositório já tenha sido clonado anteriormente, atualizar a cópia local através do comando:
+
+```powershell
+git pull
+```
+
+### 5.2. Configurar o ambiente Python
+
+Executar os seguintes comandos a partir da raiz do projeto:
 
 ```powershell
 python --version
