@@ -129,7 +129,7 @@ python -m venv .venv
 
 O ficheiro `requirements.txt` contém as versões do ambiente testado, incluindo dependências indiretas. Não é necessário instalar Spark, Hadoop ou Java.
 
-Iniciar os serviços:
+### 5.3. Iniciar os serviços Docker
 
 ```powershell
 docker compose -f .\docker\docker-compose.yml up -d
