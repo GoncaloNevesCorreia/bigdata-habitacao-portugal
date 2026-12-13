@@ -192,7 +192,6 @@ O catálogo SQLite `data/iceberg/catalog.db` contém as referências à tabela e
 
 Os scripts 2, 3 e 4 tratam a resposta `BucketAlreadyOwnedByYou`, permitindo utilizar buckets já existentes. O passo 2 substitui os documentos da coleção `concelhos` pelos dados preparados, removendo alterações anteriores; o passo 5 acrescenta um novo evento de auditoria a cada execução. O passo 4 recria a tabela Iceberg, pelo que não deve ser utilizado para preservar o histórico de uma tabela existente.
 
-- **Compose não encontra o ficheiro:** confirmar que `Test-Path .\docker\docker-compose.yml` devolve `True`. Verificar se o ZIP não foi extraído com duas pastas do mesmo nome.
 - **Docker não responde:** abrir Docker Desktop e confirmar `docker version` (secção Server).
 - **Falha na extensão httpfs:** confirmar acesso à Internet e a disponibilidade da extensão para a versão do DuckDB instalada.
 - **Metadados Iceberg inexistentes:** se foi reutilizado um catálogo antigo incompatível com o armazenamento S3 atual, salvaguardar o ficheiro `catalog.db` com outro nome e executar o passo 4 novamente, apenas num ambiente de desenvolvimento em que se pretende recriar a tabela. Não distribuir o catálogo antigo nem eliminar metadados de tabelas válidas.
